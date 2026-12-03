@@ -1,0 +1,9 @@
+{
+  "versionCode": 24,
+  "versionName": "1.7.5",
+  "apkUrl": "https://github.com/thuwalabrian/together-releases/raw/main/Together.apk",
+  "sha256": "a472c164290635ee36c8e91f20889f1841c79009520937513fcc911660e0a89e",
+  "sizeBytes": 32834328,
+  "notes": "Settings and diagnostics now show the version you actually have installed.",
+  "publishedAt": "2026-12-03T05:43:47Z"
+}
