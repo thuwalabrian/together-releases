@@ -1,0 +1,9 @@
+{
+  "versionCode": 28,
+  "versionName": "1.8.2",
+  "apkUrl": "https://github.com/thuwalabrian/together-releases/raw/main/Together.apk",
+  "sha256": "bd1e43dfa33be3ebfe23df38dccc39a04efe4ff1e0c2d753f692f61c5a13ea16",
+  "sizeBytes": 32911524,
+  "notes": "Messages show up while Together is open without waiting on every relay first. Pairing confirms as soon as you tap. A photo or voice note no longer slows the texts that come after it. If the quiet connection drops, Together looks again within a couple of seconds, and within a couple of minutes if the phone had put the app to sleep.",
+  "publishedAt": "2026-12-17T12:13:40Z"
+}
