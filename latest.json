@@ -1,0 +1,9 @@
+{
+  "versionCode": 42,
+  "versionName": "1.8.16",
+  "apkUrl": "https://github.com/thuwalabrian/together-releases/raw/main/Together.apk",
+  "sha256": "4673ef3d78c8193ab1264bfe2e8dafbbc2fa916ed4b3a6803003b5b2f7af32f7",
+  "sizeBytes": 43061645,
+  "notes": "Video calls connect reliably, and hanging up always works.",
+  "publishedAt": "2027-01-01T07:54:12Z"
+}
